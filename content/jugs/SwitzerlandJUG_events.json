@@ -4,15 +4,11 @@
   "name": "Java User Group Switzerland",
   "country": "Switzerland",
   "source_file": "content/jugs/SwitzerlandJUG.md",
-  "fetched_at": "2026-11-22T03:26:35+00:00",
+  "fetched_at": "2026-11-29T03:27:34+00:00",
   "sources": [
     {
       "kind": "calendar",
       "url": "http://www.jug.ch"
-    },
-    {
-      "kind": "calendar-ical",
-      "url": "http://www.jug.ch/events/vcalendar/ical.php?event=1042"
     },
     {
       "kind": "calendar-ical",
@@ -25,6 +21,10 @@
     {
       "kind": "calendar-ical",
       "url": "http://www.jug.ch/events/vcalendar/ical.php?event=1049"
+    },
+    {
+      "kind": "calendar-ical",
+      "url": "http://www.jug.ch/events/vcalendar/ical.php?event=1051"
     }
   ],
   "events": [
