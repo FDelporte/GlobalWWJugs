@@ -4,11 +4,15 @@
   "name": "JUG CH Basel",
   "country": "Switzerland",
   "source_file": "content/jugs/BaselJUG.md",
-  "fetched_at": "2026-12-06T03:25:39+00:00",
+  "fetched_at": "2026-12-13T03:31:23+00:00",
   "sources": [
     {
       "kind": "calendar",
       "url": "https://www.jug.ch/events/basel/"
+    },
+    {
+      "kind": "calendar-ical",
+      "url": "https://www.jug.ch/events/vcalendar/ical.php?event=1050"
     }
   ],
   "events": [
